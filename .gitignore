@@ -1,0 +1,9 @@
+node_modules/
+dist/
+site/
+.wrangler/
+# not part of the web deck
+.design/
+build.py
+*.pptx
+index 2.html
