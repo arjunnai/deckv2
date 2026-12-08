@@ -106,7 +106,7 @@ node fonts.mjs                                  # smallest rendered text per sli
 npm run build                                   # writes dist/ and deck.html
 ```
 
-5. Deploy (Cloudflare): `cp deck.html site/index.html && wrangler deploy`.
+5. Push to `main`. GitHub Actions (`.github/workflows/deploy.yml`) builds and deploys to Cloudflare.
 
 ## Don'ts
 
